@@ -1,0 +1,5 @@
+{
+  "name": "Patent2SciRep",
+  "description": "Convert HTML/Markdown patent documents into Scientific Reports compliant Word manuscripts with editable equations.",
+  "requestFramePermissions": []
+}
